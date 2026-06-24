@@ -1,0 +1,6 @@
+# Core teaching project (rag_from_scratch.py) needs only:
+numpy>=1.24
+
+# Optional bridge to real neural embeddings (rag_with_real_embeddings.py).
+# Uncomment to install. Downloads a ~90 MB model on first run and needs internet.
+# sentence-transformers>=2.2
